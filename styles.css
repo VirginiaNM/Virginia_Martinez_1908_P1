@@ -1,0 +1,18 @@
+
+* {
+    margin: 0;
+    padding:0;
+    
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    background-color: #fff;
+
+}
+
+@media (max-width: 600px) {
+    .titulo {
+        font-size: 20px;
+    }
+}
